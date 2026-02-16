@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <h1 class="text-6xl text-center font-bold text-blue-300">Weather App</h1>
+    <div class="container mt-10 mx-auto">
+        <div class="flex px-120 mb-10 gap-x-5 ">
+            <input type="text" id="city"
+                class="border-3 bg-blue-300 border-blue-500 text-black text-3xl outline-0 p-3 rounded-[20px]"
+                placeholder="Enter City Name">
+            <button onclick="getWeather()" id="getWeather" class="bg-blue-300 border-3 border-blue-500 text-3xl cursor-pointer text-black p-3 rounded-[20px]"> Get Weather </button>
+        </div>
+        <div id="weather" class=" p-5 text-4xl font-bold text-black bg-amber-100"  >
+            <h2 id="city-name" class="mb-5"></h2>
+            <h6 id="city-time" class="mb-5"></h6>
+            <p id="city-temp" class="mb-5"></p>
+
+        </div>
+
+    </div>
+
+    <script src="weather.js"> </script>
+</body>
+
+</html>
